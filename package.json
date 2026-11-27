@@ -1,0 +1,17 @@
+{
+  "name": "svoya-lenta-obsidian",
+  "version": "1.0.0",
+  "description": "Плагин Obsidian для сайта «Своя лента»",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc --noEmit && node esbuild.config.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.14.4",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "type": "module"
+}

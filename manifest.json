@@ -1,0 +1,9 @@
+{
+  "id": "svoya-lenta",
+  "name": "Своя лента",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Синхронизирует заметки и журнал просмотров с вашим сайтом «Своя лента».",
+  "author": "abylau2",
+  "isDesktopOnly": false
+}
